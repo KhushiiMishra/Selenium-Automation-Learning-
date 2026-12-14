@@ -1,4 +1,4 @@
-# SauceDemo Selenium Automation Testing
+# Selenium Automation Testing
 
 ## Project Overview
 This project focuses on automating test cases for the SauceDemo e-commerce application using Python and Selenium WebDriver.
