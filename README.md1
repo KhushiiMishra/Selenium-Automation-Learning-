@@ -1,0 +1,30 @@
+# Selenium with Python – Practice Repository
+
+This repository contains my hands-on practice of Selenium WebDriver using Python and PyCharm as I learn QA Automation.
+
+## Topics Covered
+
+### Day 1 – First Selenium Test
+- Launching Chrome browser
+- Opening a website using Selenium
+- Locating elements
+- Performing login automation
+
+### Day 2 – Selenium Locators
+- ID
+- Name
+- Class Name
+- Tag Name
+- Link Text
+- Partial Link Text
+- CSS Selector
+- Locating elements using HTML attributes
+
+## Tools & Technologies
+- Python
+- Selenium WebDriver
+- PyCharm
+- Google Chrome
+
+## Purpose
+To develop practical QA Automation skills through hands-on exercises and gradually build Selenium automation projects.
